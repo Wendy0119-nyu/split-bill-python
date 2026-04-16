@@ -1,4 +1,4 @@
-# split-bill-python
+
 # Split Bill Python CLI
 
 A command-line bill splitting app for groups.
